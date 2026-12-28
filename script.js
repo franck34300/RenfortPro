@@ -204,7 +204,7 @@ const missionForm=document.querySelector('#mission-search');
 missionForm?.addEventListener('submit',e=>{e.preventDefault();const skill=document.querySelector('#mission-skill').value.toLowerCase().trim();const place=document.querySelector('#mission-location').value.toLowerCase().trim();let shown=0;document.querySelectorAll('#mission-results .mission-card').forEach(card=>{const matchSkill=!skill||card.dataset.skill.includes(skill);const matchPlace=!place||card.dataset.location.includes(place);card.hidden=!(matchSkill&&matchPlace);if(!card.hidden)shown++;});let old=document.querySelector('#mission-count');if(!old){old=document.createElement('span');old.id='mission-count';document.querySelector('#mission-results').before(old);}old.textContent=shown+' mission'+(shown>1?'s':'')+' affichée'+(shown>1?'s':'');});
 const menu=document.querySelector('.menu-toggle');menu?.addEventListener('click',()=>document.querySelector('.main-nav').classList.toggle('open'));
 
-// Authentification RenfortPro — Firebase Auth + Cloud Firestore.
+// Authentification RenfortsPros — Firebase Auth + Cloud Firestore.
 import { initializeApp } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js";
 import {
   getAuth, GoogleAuthProvider, createUserWithEmailAndPassword,
@@ -531,7 +531,7 @@ async function displayAccount(user){
     return;
   }
   if(!data){
-    document.querySelector('#account-welcome').textContent='Bienvenue ! Votre profil RenfortPro doit être complété.';
+    document.querySelector('#account-welcome').textContent='Bienvenue ! Votre profil RenfortsPros doit être complété.';
     document.querySelector('#account-details').replaceChildren();
     document.querySelector('#independent-photo-setting').hidden=true;
     document.querySelector('#company-space-setting').hidden=true;
