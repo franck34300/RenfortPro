@@ -56,7 +56,7 @@ function paymentMessage(message, error = false) {
 
 async function apiPost(path, body = {}) {
   const user = auth.currentUser;
-  if (!user) throw new Error("Connectez-vous à votre compte RenfortPro.");
+  if (!user) throw new Error("Connectez-vous à votre compte RenfortsPros.");
   const token = await user.getIdToken();
   const response = await fetch(path, {
     method: "POST",
