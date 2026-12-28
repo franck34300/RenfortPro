@@ -1,4 +1,4 @@
-# RenfortPro — prototype de site
+# RenfortsPros — prototype de site
 
 Prototype front-end responsive (HTML/CSS/JS sans framework ni backend).
 
@@ -6,7 +6,7 @@ Prototype front-end responsive (HTML/CSS/JS sans framework ni backend).
 Ouvrir `index.html` dans un navigateur. Aucun outil ni installation n'est nécessaire.
 
 ## Contenu actuel
-- Page d'accueil et identité RenfortPro provisoire
+- Page d'accueil et identité RenfortsPros provisoire
 - Entrées Entreprises / Indépendants
 - Recherche de démonstration de profils et de missions (filtres métier/localisation)
 - Tarifs illustratifs : 10 €/mois entreprise, gratuit indépendant
