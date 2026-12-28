@@ -26,7 +26,7 @@
 [hidden]{display:none!important}
 @media(max-width:600px){.auth-section{padding:36px 16px}.auth-card{padding:18px}.auth-heading h2{font-size:30px}.account-panel dl{grid-template-columns:1fr;gap:3px}.account-panel dd{margin-bottom:10px}}
 
-/* Illustration d'accueil RenfortPro */
+/* Illustration d'accueil RenfortsPros */
 .renfort-visual{position:relative;overflow:hidden;background:radial-gradient(circle at 25% 20%,#f9fff8 0,#dfe9df 44%,#c5d5c7 100%);isolation:isolate}
 .renfort-visual:before{content:"";position:absolute;width:330px;height:330px;border-radius:50%;border:1px solid #19463118;left:50%;top:50%;transform:translate(-50%,-50%);box-shadow:0 0 0 35px #19463106,0 0 0 75px #19463105}
 .visual-orbit{position:absolute;border:1px dashed #24613e35;border-radius:50%;z-index:-1}
@@ -201,7 +201,7 @@
 #profile-search>#availability-filter{align-self:start}
 
 
-/* Badge discret des membres fondateurs RenfortPro */
+/* Badge discret des membres fondateurs RenfortsPros */
 .founder-badge{display:inline-flex;align-items:center;gap:5px;width:max-content;max-width:100%;margin:5px auto 2px;padding:5px 9px;border:1px solid #e8d6a8;border-radius:999px;background:#fbf4e3;color:#805d20;font-size:10px;font-weight:800;line-height:1.2}
 .admin-founder-progress-card{margin-top:13px;padding:16px;background:#fff;border:1px solid #e5e8df;border-radius:13px}
 .admin-founder-progress-card>div:first-child{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:11px}
